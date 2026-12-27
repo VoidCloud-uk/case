@@ -30,3 +30,6 @@ All parts sit flat as exported. PETG, 0.2 mm layers, 3 walls, 15% infill, no sup
 ## Change it
 Edit the sizes at the top of `case.py` (`GAP` is the spacer height), then run it from this folder.
 It needs Python with: numpy trimesh shapely scipy matplotlib manifold3d networkx
+
+## Licence
+[MIT](LICENSE).
