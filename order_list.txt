@@ -1,0 +1,36 @@
+VOIDCLOUD CASE - ORDER LIST
+Prices checked 27 Dec 2026, delivery included.
+
+BUY THESE (1 pack of each)
+
+1. LID SCREWS - need 4 - £4.72 (pack of 50)
+   M3 x 12 mm pan head, B&Q online
+   https://www.diy.com/departments/m3-3mm-x-12mm-pack-of-50-din-7985-zinc-plated-steel-phillips-pan-head-machine-screws-g09b/5059629191625_BQ.prd
+
+2. HARD DRIVE SCREWS - need 3 - £7.00 (pack of 25)
+   6-32 x 1/4" pan head, eBay
+   https://www.ebay.co.uk/itm/116991756554
+
+3. STICK-ON FEET - need 4 - £5.99 (pack of 16)
+   13 mm wide, 4.3 mm tall, B&Q online
+   https://www.diy.com/departments/13mm-clear-self-adhesive-rubber-bumper-pads-pack-of-16-silicone-cushion-feet-for-doors-cabinets-furniture-surface-protectors/0039003099674_BQ.prd
+
+4. FAN - need 1 - PICK ONE (skip for the flat lid)
+   Cheap: 80 x 80 x 25 mm 5V USB, £7.36, eBay
+   https://www.ebay.co.uk/itm/318393161406
+   Quiet: Noctua NF-A8 5V, £23.15, eBay
+   https://www.ebay.co.uk/itm/198830216652
+
+5. PC FAN SCREWS - need 4 (skip for the flat lid)
+   About 5 x 10 mm. Skip if they come with the fan. Price not checked.
+
+TOTAL (not counting fan screws)
+   Flat lid, no fan:  £17.71
+   With cheap fan:    £25.07
+   With Noctua fan:   £40.86
+
+YOU MAY ALREADY HAVE
+   1 x USB phone charger (powers the fan)
+   1 x long thin cross-head screwdriver, PH1 for the lid screws
+   1 x cross-head screwdriver, PH2 for the drive and fan screws
+   PETG filament for the lid
